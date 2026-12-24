@@ -1,0 +1,2 @@
+# One owner/repository per line (case-insensitive).
+# Add manually rejected or out-of-scope discovery candidates here.

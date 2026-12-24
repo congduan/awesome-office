@@ -230,6 +230,8 @@ Contributions are welcome! Please open a PR to add projects. Criteria:
 2. Actively maintained or historically significant (tiny new derivatives of already-listed projects — e.g. forks/ports with no independent track record — are best gathered under the parent project's entry)
 3. Must read and/or write real office document formats (Word, Excel, PowerPoint — Open XML, legacy binary, OLE2) — grid/widget-only projects without office format I/O are out of scope
 
+For the weekly automated metadata refresh and candidate-review process, see [Maintenance](maintenance/README.md).
+
 ## License
 
 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
