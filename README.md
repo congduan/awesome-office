@@ -42,7 +42,7 @@ Full-blown office suites, online editors, and collaborative workspaces.
 - [docx-editor](https://github.com/superdoc/docx-editor) - SuperDoc - Build AI agents that work with DOCX (DOCX Editor, DOCX Agent SDK) `⭐ 1.2k`
 - [VibeOffice](https://github.com/tcchen2026/VibeOffice) - Local-first browser office suite that opens, edits and saves DOCX, XLSX and PPTX without a server (Apache-2.0) `⭐ 1.5k`
 - [ElyOffice](https://github.com/ELY-Open-Source/ElyOffice) - Ely Office: offline-first desktop apps in Rust and GPUI `⭐ 2.2k`
-- [ibisOffice](https://github.com/ibisjp/ibis-office) - Rust and GPUI office suite with GPU rendering, DOCX/XLSX/PPTX editing, desktop and WebAssembly targets, plus MCP (AGPL-3.0 / commercial dual license) `⭐ 822`
+- [ibisOffice](https://github.com/ibisjp/ibis-office) - Rust and GPUI office suite with GPU rendering, DOCX/XLSX/PPTX editing, desktop and WebAssembly targets, plus MCP (AGPL-3.0 / commercial dual license) `⭐ 823`
 - [Kantor](https://github.com/dzulfikar08/kantor) - Native Rust/GPUI desktop suite for DOCX, XLSX and PPTX, with legacy-format imports and a CLI (AGPL-3.0) `⭐ 95`
 - [edentext](https://github.com/stffnb/edentext) - Web-based word processor for docx files, private by design `⭐ 704`
 - [ElixirOffice](https://github.com/leag1234/ElixirOffice) - Office suite that feels like Microsoft Office (ribbon, shortcuts, layout fidelity); edits `.docx`/`.xlsx`/`.pptx` and OpenDocument via a WebAssembly converter, desktop + self-hosted, derived from ONLYOFFICE `⭐ 1.0k`
@@ -158,7 +158,7 @@ AI-era tools that turn office documents into structured, LLM-ready data.
 - [MinerU](https://github.com/opendatalab/MinerU) - Transforms Office docs into LLM-ready markdown/JSON `⭐ 85.7k`
 - [docling](https://github.com/docling-project/docling) - Get your documents ready for gen AI `⭐ 72.4k`
 - [unstructured](https://github.com/Unstructured-IO/unstructured) - Open-source ETL for turning documents into structured data for LLMs `⭐ 16.0k`
-- [OpenDocKit](https://github.com/hyeonsang010716/OpenDocKit) - MIT-licensed Python toolkit for extracting structured Markdown from DOCX, XLSX, PPTX, legacy Office and other document formats `⭐ 151`
+- [OpenDocKit](https://github.com/hyeonsang010716/OpenDocKit) - MIT-licensed Python toolkit for extracting structured Markdown from DOCX, XLSX, PPTX, legacy Office and other document formats `⭐ 152`
 
 ## Legacy / Office 2003 Era Formats
 
