@@ -44,7 +44,7 @@ class MaintenanceTest(unittest.TestCase):
         unknown = repo("a/unknown")
         unknown["license"] = None
         items = [repo("a/one"), repo("a/ignore"), repo("a/fork", fork=True),
-                 repo("a/archive", archived=True), unknown, repo("new/good", 150)]
+                 repo("a/archive", archived=True), repo("a/awesome-docx"), unknown, repo("new/good", 150)]
         candidates, warnings = m.discover(lambda path: {"items": items}, {"a/one"}, {"a/ignore"}, TODAY)
         self.assertEqual([item["full_name"] for item in candidates], ["new/good"])
         self.assertEqual(warnings, [])

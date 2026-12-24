@@ -142,7 +142,7 @@ def discover(fetch, known, ignored, today):
     candidates = {}
     warnings = []
     for keyword in QUERIES:
-        query = f"{keyword} in:name,description,readme stars:>=30 pushed:>={cutoff} archived:false fork:false"
+        query = f"{keyword} in:name,description stars:>=30 pushed:>={cutoff} archived:false fork:false"
         params = urllib.parse.urlencode({"q": query, "sort": "updated", "order": "desc", "per_page": 50})
         try:
             response = fetch("/search/repositories?" + params)
@@ -157,6 +157,7 @@ def discover(fetch, known, ignored, today):
             license_id = (item.get("license") or {}).get("spdx_id")
             if (not REPO_NAME.fullmatch(name) or key in known or key in ignored or
                 item.get("private") or item.get("archived") or item.get("fork") or
+                re.search(r"(^|[-_.])awesome($|[-_.])", name.split("/", 1)[-1], re.I) or
                 license_id not in LICENSES or not isinstance(item.get("stargazers_count"), int)):
                 continue
             candidates[key] = item
