@@ -53,31 +53,31 @@ None.
 
 Check each project's actual DOC/DOCX, XLS/XLSX, PPT/PPTX or OLE2 read/write implementation, license, independent maintenance and category before inclusion. Search matches and a detected license are not sufficient.
 
-- [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) — ⭐ 86.7k, MIT, last push 2026-12-24
-- [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) — ⭐ 32.8k, MIT, last push 2026-12-23
-- [pipipi-pikachu/PPTist](https://github.com/pipipi-pikachu/PPTist) — ⭐ 9.6k, AGPL-3.0, last push 2026-12-20
-- [ONLYOFFICE/DesktopEditors](https://github.com/ONLYOFFICE/DesktopEditors) — ⭐ 6.0k, AGPL-3.0, last push 2026-11-13
+- [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) — ⭐ 87.3k, MIT, last push 2026-12-28
+- [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) — ⭐ 32.9k, MIT, last push 2026-12-27
+- [pipipi-pikachu/PPTist](https://github.com/pipipi-pikachu/PPTist) — ⭐ 9.6k, AGPL-3.0, last push 2026-12-27
+- [ONLYOFFICE/DesktopEditors](https://github.com/ONLYOFFICE/DesktopEditors) — ⭐ 6.1k, AGPL-3.0, last push 2026-11-13
 - [freedomofpress/dangerzone](https://github.com/freedomofpress/dangerzone) — ⭐ 5.9k, AGPL-3.0, last push 2026-12-21
-- [nyblnet/bento](https://github.com/nyblnet/bento) — ⭐ 5.8k, MIT, last push 2026-12-24
+- [nyblnet/bento](https://github.com/nyblnet/bento) — ⭐ 5.9k, MIT, last push 2026-12-28
 - [XinaTian/MROffice](https://github.com/XinaTian/MROffice) — ⭐ 4.5k, AGPL-3.0, last push 2026-12-23
 - [ONLYOFFICE/CommunityServer](https://github.com/ONLYOFFICE/CommunityServer) — ⭐ 3.2k, Apache-2.0, last push 2026-12-22
-- [deusyu/translate-book](https://github.com/deusyu/translate-book) — ⭐ 2.6k, MIT, last push 2026-12-24
-- [ONLYOFFICE/Docker-DocumentServer](https://github.com/ONLYOFFICE/Docker-DocumentServer) — ⭐ 2.6k, AGPL-3.0, last push 2026-12-24
-- [dilshod/xlsx2csv](https://github.com/dilshod/xlsx2csv) — ⭐ 1.8k, MIT, last push 2026-12-21
-- [weshatheleopard/rubyXL](https://github.com/weshatheleopard/rubyXL) — ⭐ 1.3k, MIT, last push 2026-12-21
-- [AgriciDaniel/jev-seo](https://github.com/AgriciDaniel/jev-seo) — ⭐ 1.1k, MIT, last push 2026-12-24
-- [flowershow/flowershow](https://github.com/flowershow/flowershow) — ⭐ 1.1k, AGPL-3.0, last push 2026-12-23
+- [deusyu/translate-book](https://github.com/deusyu/translate-book) — ⭐ 2.6k, MIT, last push 2026-12-28
+- [ONLYOFFICE/Docker-DocumentServer](https://github.com/ONLYOFFICE/Docker-DocumentServer) — ⭐ 2.6k, AGPL-3.0, last push 2026-12-28
+- [unvell/ReoGrid](https://github.com/unvell/ReoGrid) — ⭐ 1.6k, MIT, last push 2026-12-25
+- [westonganger/spreadsheet_architect](https://github.com/westonganger/spreadsheet_architect) — ⭐ 1.4k, MIT, last push 2026-12-26
+- [weshatheleopard/rubyXL](https://github.com/weshatheleopard/rubyXL) — ⭐ 1.3k, MIT, last push 2026-12-28
+- [flowershow/flowershow](https://github.com/flowershow/flowershow) — ⭐ 1.1k, AGPL-3.0, last push 2026-12-27
 - [nexu-io/codex-slides](https://github.com/nexu-io/codex-slides) — ⭐ 1.0k, MIT, last push 2026-12-23
-- [officecli/officedex](https://github.com/officecli/officedex) — ⭐ 1.0k, GPL-3.0, last push 2026-12-21
-- [ONLYOFFICE/onlyoffice-nextcloud](https://github.com/ONLYOFFICE/onlyoffice-nextcloud) — ⭐ 765, AGPL-3.0, last push 2026-09-25
-- [addsumtech/slides_maker](https://github.com/addsumtech/slides_maker) — ⭐ 758, MIT, last push 2026-12-24
-- [sveinungf/spreadcheetah](https://github.com/sveinungf/spreadcheetah) — ⭐ 723, MIT, last push 2026-12-23
-- [aboard-io/tinylittleoffice](https://github.com/aboard-io/tinylittleoffice) — ⭐ 676, MIT, last push 2026-12-16
-- [caxlsx/caxlsx](https://github.com/caxlsx/caxlsx) — ⭐ 653, MIT, last push 2026-12-19
-- [richardr1126/openreader](https://github.com/richardr1126/openreader) — ⭐ 638, MIT, last push 2026-12-24
-- [bokuweb/docx-rs](https://github.com/bokuweb/docx-rs) — ⭐ 560, MIT, last push 2026-12-24
-- [kz26/PyExcelerate](https://github.com/kz26/PyExcelerate) — ⭐ 560, BSD-2-Clause, last push 2026-12-21
-- [brechtsanders/xlsxio](https://github.com/brechtsanders/xlsxio) — ⭐ 528, MIT, last push 2026-12-20
+- [addsumtech/slides_maker](https://github.com/addsumtech/slides_maker) — ⭐ 773, MIT, last push 2026-12-27
+- [sveinungf/spreadcheetah](https://github.com/sveinungf/spreadcheetah) — ⭐ 725, MIT, last push 2026-12-27
+- [aboard-io/tinylittleoffice](https://github.com/aboard-io/tinylittleoffice) — ⭐ 677, MIT, last push 2026-12-27
+- [richardr1126/openreader](https://github.com/richardr1126/openreader) — ⭐ 643, MIT, last push 2026-12-28
+- [kz26/PyExcelerate](https://github.com/kz26/PyExcelerate) — ⭐ 560, BSD-2-Clause, last push 2026-12-27
+- [brechtsanders/xlsxio](https://github.com/brechtsanders/xlsxio) — ⭐ 528, MIT, last push 2026-12-26
+- [MartinPacker/md2pptx](https://github.com/MartinPacker/md2pptx) — ⭐ 517, MIT, last push 2026-12-27
+- [floodtide/dom-docx](https://github.com/floodtide/dom-docx) — ⭐ 496, MIT, last push 2026-12-07
+- [optilude/xlsx-template](https://github.com/optilude/xlsx-template) — ⭐ 460, MIT, last push 2026-12-27
+- [prash-p/anything](https://github.com/prash-p/anything) — ⭐ 433, MIT, last push 2026-12-27
 
 ## Discovery limitations
 
