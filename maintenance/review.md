@@ -63,6 +63,7 @@ Check each project's actual DOC/DOCX, XLS/XLSX, PPT/PPTX or OLE2 read/write impl
 - [ONLYOFFICE/CommunityServer](https://github.com/ONLYOFFICE/CommunityServer) — ⭐ 3.2k, Apache-2.0, last push 2026-12-22
 - [deusyu/translate-book](https://github.com/deusyu/translate-book) — ⭐ 2.6k, MIT, last push 2026-12-28
 - [ONLYOFFICE/Docker-DocumentServer](https://github.com/ONLYOFFICE/Docker-DocumentServer) — ⭐ 2.6k, AGPL-3.0, last push 2026-12-28
+- [dilshod/xlsx2csv](https://github.com/dilshod/xlsx2csv) — ⭐ 1.8k, MIT, last push 2026-12-28
 - [unvell/ReoGrid](https://github.com/unvell/ReoGrid) — ⭐ 1.6k, MIT, last push 2026-12-25
 - [westonganger/spreadsheet_architect](https://github.com/westonganger/spreadsheet_architect) — ⭐ 1.4k, MIT, last push 2026-12-26
 - [weshatheleopard/rubyXL](https://github.com/weshatheleopard/rubyXL) — ⭐ 1.3k, MIT, last push 2026-12-28
@@ -72,12 +73,11 @@ Check each project's actual DOC/DOCX, XLS/XLSX, PPT/PPTX or OLE2 read/write impl
 - [sveinungf/spreadcheetah](https://github.com/sveinungf/spreadcheetah) — ⭐ 725, MIT, last push 2026-12-27
 - [aboard-io/tinylittleoffice](https://github.com/aboard-io/tinylittleoffice) — ⭐ 677, MIT, last push 2026-12-27
 - [richardr1126/openreader](https://github.com/richardr1126/openreader) — ⭐ 643, MIT, last push 2026-12-28
-- [kz26/PyExcelerate](https://github.com/kz26/PyExcelerate) — ⭐ 560, BSD-2-Clause, last push 2026-12-27
+- [kz26/PyExcelerate](https://github.com/kz26/PyExcelerate) — ⭐ 560, BSD-2-Clause, last push 2026-12-28
 - [brechtsanders/xlsxio](https://github.com/brechtsanders/xlsxio) — ⭐ 528, MIT, last push 2026-12-26
 - [MartinPacker/md2pptx](https://github.com/MartinPacker/md2pptx) — ⭐ 517, MIT, last push 2026-12-27
 - [floodtide/dom-docx](https://github.com/floodtide/dom-docx) — ⭐ 496, MIT, last push 2026-12-07
 - [optilude/xlsx-template](https://github.com/optilude/xlsx-template) — ⭐ 460, MIT, last push 2026-12-27
-- [prash-p/anything](https://github.com/prash-p/anything) — ⭐ 433, MIT, last push 2026-12-27
 
 ## Discovery limitations
 

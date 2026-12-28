@@ -117,7 +117,7 @@ Generate, parse, and render Office documents in the browser or Node.js.
 - [docx-templates](https://github.com/guigrpa/docx-templates) - Fill real .docx templates with embedded JavaScript commands, Node and browser `⭐ 1.1k`
 - [xlsx-populate](https://github.com/dtjohnson/xlsx-populate) - Parse and generate .xlsx in JS, preserving existing workbook styles `⭐ 999`
 - [vue-office](https://github.com/501351981/vue-office) - Vue component collection to preview Word (.docx), Excel (.xlsx/.xls) and PowerPoint (.pptx) files `⭐ 5.8k`
-- [office-open-xml-viewer](https://github.com/yukiyokotani/office-open-xml-viewer) - Canvas-based, read-only DOCX/XLSX/PPTX viewer and headless rendering engines for browser applications (MIT) `⭐ 928`
+- [office-open-xml-viewer](https://github.com/yukiyokotani/office-open-xml-viewer) - Canvas-based, read-only DOCX/XLSX/PPTX viewer and headless rendering engines for browser applications (MIT) `⭐ 929`
 - [office-engine](https://github.com/p10node/office-engine) - Browser-based viewing and editing of DOCX, XLSX and PPTX; imports legacy DOC/XLS/PPT and OpenDocument into OOXML (MIT) `⭐ 192`
 
 ### Go / PHP / Rust / C & Others
@@ -155,7 +155,7 @@ Convert and process office documents between formats.
 AI-era tools that turn office documents into structured, LLM-ready data.
 
 - [markitdown](https://github.com/microsoft/markitdown) - Python tool for converting files and office documents to Markdown. `⭐ 204.9k`
-- [MinerU](https://github.com/opendatalab/MinerU) - Transforms Office docs into LLM-ready markdown/JSON `⭐ 87.5k`
+- [MinerU](https://github.com/opendatalab/MinerU) - Transforms Office docs into LLM-ready markdown/JSON `⭐ 87.6k`
 - [docling](https://github.com/docling-project/docling) - Get your documents ready for gen AI `⭐ 72.5k`
 - [unstructured](https://github.com/Unstructured-IO/unstructured) - Open-source ETL for turning documents into structured data for LLMs `⭐ 16.0k`
 - [OpenDocKit](https://github.com/hyeonsang010716/OpenDocKit) - MIT-licensed Python toolkit for extracting structured Markdown from DOCX, XLSX, PPTX, legacy Office and other document formats `⭐ 154`
@@ -192,7 +192,7 @@ Official specifications of the document formats that all these projects implemen
 Other curated lists in nearby territory. *(Meta-lists by nature are exempt from the Word/Excel/PPT I/O criterion — they are pointers, not office tools.)*:
 
 - [sindresorhus/awesome](https://github.com/sindresorhus/awesome) - The mother of all awesome lists `⭐ 559.7k`
-- [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - Self-hostable free software, including many office/collaboration tools `⭐ 350.6k`
+- [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - Self-hostable free software, including many office/collaboration tools `⭐ 350.7k`
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - The curated list of MCP servers (has an office/document section) `⭐ 99.7k`
 
 ## AI Agent Skills & MCP Servers
