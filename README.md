@@ -198,6 +198,8 @@ Other curated lists in nearby territory. *(Meta-lists by nature are exempt from 
 ## AI Agent Skills & MCP Servers
 
 Tools that let AI agents (Claude, ChatGPT, Codex, Cursor...) create and edit office documents.
+- [kinetideck](https://github.com/claptbyvinny/kinetideck) - Animation-first PowerPoint workspace for AI agents: code-defined timelines compiled to native .pptx animation XML, procedural sound synthesis, and a preview/QA pipeline that runs without PowerPoint `⭐ 1`
+
 
 ### Agent Skills
 
